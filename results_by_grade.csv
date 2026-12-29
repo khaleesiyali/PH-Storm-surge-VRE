@@ -1,0 +1,16 @@
+Area,Layer,No visible damage,Possibly damaged,Damaged,Destroyed,Destroyed share of damaged inside
+All,Flood 100yr,30.9,42.3,35.4,9.6,9.5
+All,SSA1,0.8,4.6,7.8,40.0,69.5
+All,SSA2,1.8,12.0,21.2,54.9,53.7
+All,SSA3,7.8,40.6,39.1,66.7,40.6
+All,SSA4,26.7,69.4,55.6,74.2,33.8
+Cebu City side,Flood 100yr,54.5,66.4,78.3,68.8,10.2
+Cebu City side,SSA1,0.0,0.0,0.0,0.0,
+Cebu City side,SSA2,2.9,7.2,14.9,7.8,7.0
+Cebu City side,SSA3,17.6,32.2,37.8,42.2,12.6
+Cebu City side,SSA4,60.6,79.6,74.7,75.0,10.8
+Mactan,Flood 100yr,19.2,23.7,16.5,2.8,8.0
+Mactan,SSA1,1.2,8.1,11.3,44.6,69.5
+Mactan,SSA2,1.2,15.7,24.0,60.2,59.5
+Mactan,SSA3,3.0,47.0,39.7,69.4,48.0
+Mactan,SSA4,9.9,61.6,47.1,74.1,44.8
